@@ -1,0 +1,4 @@
+node_modules/
+archive_media/
+server.log
+.env

@@ -1,0 +1,13 @@
+{
+  "name": "wa-archive",
+  "version": "1.0.0",
+  "description": "Personal WhatsApp message and media archive that prevents sender deletion loss",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1"
+  }
+}
