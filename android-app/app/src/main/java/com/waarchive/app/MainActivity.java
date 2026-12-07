@@ -18,7 +18,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main.xml);
+        setContentView(R.layout.activity_main);
 
         webView = findViewById(R.id.archiveWebView);
         WebSettings settings = webView.getSettings();
